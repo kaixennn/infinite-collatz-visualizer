@@ -1,0 +1,5 @@
+{
+  "name": "Infinite Collatz Visualizer",
+  "description": "A high-performance visualization tool for the Collatz Conjecture, supporting arbitrarily large integers using native BigInt and logarithmic scaling.",
+  "requestFramePermissions": []
+}
